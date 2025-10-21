@@ -5,9 +5,9 @@ namespace Flark\Core;
 use Flark\Frame\interfaces\CommandInterface;
 use Flark\Patterns\Singleton;
 
-final class Commander extends Singleton
+final class Chief extends Singleton
 {
-    /** @var  CommandInterface[] $commands*/
+    /** @var  CommandInterface[] $commands */
     private array $commands;
 
     public function __construct()
@@ -18,18 +18,20 @@ final class Commander extends Singleton
     public function listCommands()
     {
         foreach ($this->commands as $name => $class) {
-            echo "flark $name - {$class::description()}" . PHP_EOL;
+            echo str_pad("flark $name", 30, ' ', STR_PAD_RIGHT) . "- {$class::description()}" . PHP_EOL;
         }
     }
 
-    public function hasCommand(string $command): bool
+    public function execute(string $command, array $args = [])
     {
-        return isset($this->commands[$command]);
-    }
+        if (!isset($this->commands[$command])) {
+            echo var_dump('Execute flark help to show command list.');
+            return;
+        }
 
-    public function makeCommand(string $command): void
-    {
-        $command = new $this->commands[$command];
+        $command = $this->commands[$command];
+        /** @var CommandInterface */
+        $command = new $command(...$args);
         $command->run();
     }
 

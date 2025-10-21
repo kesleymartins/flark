@@ -1,0 +1,148 @@
+[Mon Oct 20 23:40:09 2025] PHP 8.4.13 Development Server (http://localhost:3798) started
+[Mon Oct 20 23:40:16 2025] [::1]:56978 Accepted
+[Mon Oct 20 23:40:16 2025] [::1]:56978 [200]: GET /
+[Mon Oct 20 23:40:16 2025] [::1]:56978 Closing
+[Mon Oct 20 23:42:57 2025] [::1]:42534 Accepted
+[Mon Oct 20 23:42:57 2025] PHP Warning:  Undefined variable $router in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:42:57 2025] PHP Fatal error:  Uncaught Error: Call to a member function dispatch() on null in /home/hat/Documents/tflark/public/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:42:57 2025] [::1]:42534 [500]: GET / - Uncaught Error: Call to a member function dispatch() on null in /home/hat/Documents/tflark/public/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:42:57 2025] [::1]:42534 Closing
+[Mon Oct 20 23:43:04 2025] [::1]:43614 Accepted
+[Mon Oct 20 23:43:04 2025] PHP Warning:  Undefined variable $router in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:43:04 2025] PHP Fatal error:  Uncaught Error: Call to a member function dispatch() on null in /home/hat/Documents/tflark/public/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:43:04 2025] [::1]:43614 [500]: GET / - Uncaught Error: Call to a member function dispatch() on null in /home/hat/Documents/tflark/public/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:43:04 2025] [::1]:43614 Closing
+[Mon Oct 20 23:43:05 2025] [::1]:43616 Accepted
+[Mon Oct 20 23:43:05 2025] PHP Warning:  Undefined variable $router in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:43:05 2025] PHP Fatal error:  Uncaught Error: Call to a member function dispatch() on null in /home/hat/Documents/tflark/public/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:43:05 2025] [::1]:43616 [500]: GET / - Uncaught Error: Call to a member function dispatch() on null in /home/hat/Documents/tflark/public/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:43:05 2025] [::1]:43616 Closing
+[Mon Oct 20 23:43:23 2025] [::1]:56886 Accepted
+[Mon Oct 20 23:43:23 2025] PHP Warning:  Undefined variable $router in /home/hat/Documents/tflark/public/index.php on line 25
+[Mon Oct 20 23:43:23 2025] PHP Fatal error:  Uncaught Error: Call to a member function dispatch() on null in /home/hat/Documents/tflark/public/index.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 25
+[Mon Oct 20 23:43:23 2025] [::1]:56886 [500]: GET / - Uncaught Error: Call to a member function dispatch() on null in /home/hat/Documents/tflark/public/index.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 25
+[Mon Oct 20 23:43:23 2025] [::1]:56886 Closing
+[Mon Oct 20 23:44:26 2025] [::1]:59632 Accepted
+[Mon Oct 20 23:44:26 2025] PHP Fatal error:  Uncaught Error: Class "Flark\Engine" not found in /home/hat/Documents/tflark/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 5
+[Mon Oct 20 23:44:26 2025] [::1]:59632 [500]: GET / - Uncaught Error: Class "Flark\Engine" not found in /home/hat/Documents/tflark/public/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 5
+[Mon Oct 20 23:44:26 2025] [::1]:59632 Closing
+[Mon Oct 20 23:50:36 2025] [::1]:51620 Accepted
+[Mon Oct 20 23:50:36 2025] PHP Warning:  Undefined variable $router in /home/hat/Documents/tflark/public/index.php on line 28
+[Mon Oct 20 23:50:36 2025] PHP Fatal error:  Uncaught Error: Call to a member function dispatch() on null in /home/hat/Documents/tflark/public/index.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 28
+[Mon Oct 20 23:50:36 2025] [::1]:51620 [500]: GET / - Uncaught Error: Call to a member function dispatch() on null in /home/hat/Documents/tflark/public/index.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 28
+[Mon Oct 20 23:50:36 2025] [::1]:51620 Closing
+[Mon Oct 20 23:51:47 2025] [::1]:49858 Accepted
+[Mon Oct 20 23:51:47 2025] PHP Warning:  Undefined variable $router in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:51:47 2025] PHP Fatal error:  Uncaught Error: Call to a member function dispatch() on null in /home/hat/Documents/tflark/public/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:51:47 2025] [::1]:49858 [500]: GET / - Uncaught Error: Call to a member function dispatch() on null in /home/hat/Documents/tflark/public/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:51:47 2025] [::1]:49858 Closing
+[Mon Oct 20 23:52:40 2025] [::1]:42214 Accepted
+[Mon Oct 20 23:52:40 2025] PHP Warning:  Undefined variable $engine in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:52:40 2025] PHP Fatal error:  Uncaught Error: Call to a member function dispatch() on null in /home/hat/Documents/tflark/public/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:52:40 2025] [::1]:42214 [500]: GET / - Uncaught Error: Call to a member function dispatch() on null in /home/hat/Documents/tflark/public/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:52:40 2025] [::1]:42214 Closing
+[Mon Oct 20 23:52:41 2025] [::1]:42218 Accepted
+[Mon Oct 20 23:52:41 2025] PHP Warning:  Undefined variable $engine in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:52:41 2025] PHP Fatal error:  Uncaught Error: Call to a member function dispatch() on null in /home/hat/Documents/tflark/public/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:52:41 2025] [::1]:42218 [500]: GET / - Uncaught Error: Call to a member function dispatch() on null in /home/hat/Documents/tflark/public/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:52:41 2025] [::1]:42218 Closing
+[Mon Oct 20 23:53:00 2025] [::1]:46858 Accepted
+[Mon Oct 20 23:53:00 2025] PHP Fatal error:  Uncaught Error: Call to undefined method Flark\Frame\Engine::dispatch() in /home/hat/Documents/tflark/public/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:53:00 2025] [::1]:46858 [500]: GET / - Uncaught Error: Call to undefined method Flark\Frame\Engine::dispatch() in /home/hat/Documents/tflark/public/index.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/hat/Documents/tflark/public/index.php on line 22
+[Mon Oct 20 23:53:00 2025] [::1]:46858 Closing
+[Mon Oct 20 23:53:42 2025] [::1]:40990 Accepted
+[Mon Oct 20 23:53:42 2025] PHP Warning:  Undefined property: Flark\Frame\Router::$entityManager in /home/hat/Documents/flark/src/Frame/Router.php on line 30
+[Mon Oct 20 23:53:42 2025] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, class Hat\Tflark\Controllers\PeopleController does not have a method "INDEX" in /home/hat/Documents/flark/src/Frame/Router.php:34
+Stack trace:
+#0 /home/hat/Documents/flark/src/Frame/Router.php(34): call_user_func_array()
+#1 /home/hat/Documents/flark/src/Frame/Engine.php(24): Flark\Frame\Router->dispatch()
+#2 /home/hat/Documents/tflark/public/index.php(22): Flark\Frame\Engine->start()
+#3 {main}
+  thrown in /home/hat/Documents/flark/src/Frame/Router.php on line 34
+[Mon Oct 20 23:53:42 2025] [::1]:40990 [500]: GET / - Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, class Hat\Tflark\Controllers\PeopleController does not have a method "INDEX" in /home/hat/Documents/flark/src/Frame/Router.php:34
+Stack trace:
+#0 /home/hat/Documents/flark/src/Frame/Router.php(34): call_user_func_array()
+#1 /home/hat/Documents/flark/src/Frame/Engine.php(24): Flark\Frame\Router->dispatch()
+#2 /home/hat/Documents/tflark/public/index.php(22): Flark\Frame\Engine->start()
+#3 {main}
+  thrown in /home/hat/Documents/flark/src/Frame/Router.php on line 34
+[Mon Oct 20 23:53:42 2025] [::1]:40990 Closing
+[Mon Oct 20 23:57:08 2025] [::1]:60176 Accepted
+[Mon Oct 20 23:57:08 2025] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, class Hat\Tflark\Controllers\PeopleController does not have a method "INDEX" in /home/hat/Documents/flark/src/Frame/Router.php:37
+Stack trace:
+#0 /home/hat/Documents/flark/src/Frame/Router.php(37): call_user_func_array()
+#1 /home/hat/Documents/flark/src/Frame/Engine.php(24): Flark\Frame\Router->dispatch()
+#2 /home/hat/Documents/tflark/public/index.php(22): Flark\Frame\Engine->start()
+#3 {main}
+  thrown in /home/hat/Documents/flark/src/Frame/Router.php on line 37
+[Mon Oct 20 23:57:08 2025] [::1]:60176 [500]: GET / - Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, class Hat\Tflark\Controllers\PeopleController does not have a method "INDEX" in /home/hat/Documents/flark/src/Frame/Router.php:37
+Stack trace:
+#0 /home/hat/Documents/flark/src/Frame/Router.php(37): call_user_func_array()
+#1 /home/hat/Documents/flark/src/Frame/Engine.php(24): Flark\Frame\Router->dispatch()
+#2 /home/hat/Documents/tflark/public/index.php(22): Flark\Frame\Engine->start()
+#3 {main}
+  thrown in /home/hat/Documents/flark/src/Frame/Router.php on line 37
+[Mon Oct 20 23:57:08 2025] [::1]:60176 Closing
+[Mon Oct 20 23:57:40 2025] [::1]:52820 Accepted
+[Mon Oct 20 23:57:40 2025] [::1]:52820 [200]: GET /
+[Mon Oct 20 23:57:40 2025] [::1]:52820 Closing

@@ -1,15 +1,20 @@
 #!/usr/bin/env php
 <?php
 
-use Flark\Engine;
+use Flark\Core\Chief;
 
-require __DIR__ . '/../vendor/autoload.php';
+require_once __DIR__ . '/../vendor/autoload.php';
 
-$order = $argv[1] ?? null;
+array_shift($argv);
+$order = array_shift($argv);
+$args = $argv;
 
-$engine = Engine::getInstance();
+$chief = Chief::getInstance();
 
-/** @var $engine Engine */
-$engine = Engine::getInstance();
-$engine->execCommand($order);
+if (is_null($order) || $order === 'help') {
+    echo "~ Flark's help menu ~\n\n";
+    $chief->listCommands();
+    return;
+}
 
+$chief->execute($order, $args);
