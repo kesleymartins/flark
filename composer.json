@@ -1,0 +1,15 @@
+{
+    "name": "kesleymartins/flark",
+    "description": "Minha biblioteca de cache",
+    "type": "library",
+    "version": "1.0.0",
+    "autoload": {
+        "psr-4": {
+            "Flark\\": "src/"
+        }
+    },
+    "bin": ["bin/flark"],
+    "require": {
+        "php": ">=8.4"
+    }
+}

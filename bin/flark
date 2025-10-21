@@ -1,0 +1,15 @@
+#!/usr/bin/env php
+<?php
+
+use Flark\Engine;
+
+require __DIR__ . '/../vendor/autoload.php';
+
+$order = $argv[1] ?? null;
+
+$engine = Engine::getInstance();
+
+/** @var $engine Engine */
+$engine = Engine::getInstance();
+$engine->execCommand($order);
+
