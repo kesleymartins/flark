@@ -1,10 +1,17 @@
-<?php
+<?php declare(strict_types=1);
 
 namespace Flark\Frame;
 
 use Flark\Patterns\Singleton;
 
-class Engine extends Singleton
+/**
+ * Ponto de partida da aplicação
+ *
+ * @author Kesley Martins
+ *
+ * @extends Singleton
+ */
+final class Engine extends Singleton
 {
     private static Router $router;
 
@@ -14,6 +21,8 @@ class Engine extends Singleton
     }
 
     /**
+     * Método para realizar a configuração de rotas
+     *
      * @param callable(): mixed $function
      */
     public function setupRoutes(callable $function): void
@@ -21,9 +30,10 @@ class Engine extends Singleton
         $function(self::$router);
     }
 
-    public function start(string $requestedRoute, $action): void
+    public function start(): void
     {
         $requestMethod = $_SERVER['REQUEST_METHOD'];
+        $requestUri = $_SERVER['REQUEST_URI'];
 
         if (isset($_POST['_method']) && $_POST['_method']) {
             $requestMethod = $_POST['_method'];
@@ -31,6 +41,6 @@ class Engine extends Singleton
 
         session_start();
 
-        self::$router->dispatch($requestedRoute, $action);
+        self::$router->dispatch($requestUri, $requestMethod);
     }
 }

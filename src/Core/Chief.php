@@ -5,6 +5,11 @@ namespace Flark\Core;
 use Flark\Frame\interfaces\CommandInterface;
 use Flark\Patterns\Singleton;
 
+/**
+ * Gerencia e executa os comandos criados
+ *
+ * @author Kesley Martins
+ */
 final class Chief extends Singleton
 {
     /** @var  CommandInterface[] $commands */
@@ -45,7 +50,9 @@ final class Chief extends Singleton
         foreach ($files as $file) {
             $className = $namespace . basename($file, '.php');
 
+
             if (!class_exists($className)) {
+                echo var_dump($className);
                 throw new \DomainException('Class não definida');
             }
 

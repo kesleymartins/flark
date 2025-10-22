@@ -4,7 +4,12 @@ namespace Flark\Frame;
 
 use Flark\Patterns\Singleton;
 
-class Router extends Singleton
+/**
+ * @author Kesley Martins
+ *
+ * @extends Singleton
+ */
+final class Router extends Singleton
 {
     private array $routes = [];
 
@@ -27,7 +32,7 @@ class Router extends Singleton
             $requestedRoute = $this->removeGetParams($requestedRoute);
 
             if (!preg_match($pattern, $requestedRoute) || !$route['action'] === $action) { 
-                throw new \DomainException("sla vei.");
+                continue;
             }
 
             $controller = new $route['controller']();
