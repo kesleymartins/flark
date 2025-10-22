@@ -50,9 +50,7 @@ final class Chief extends Singleton
         foreach ($files as $file) {
             $className = $namespace . basename($file, '.php');
 
-
             if (!class_exists($className)) {
-                echo var_dump($className);
                 throw new \DomainException('Class não definida');
             }
 

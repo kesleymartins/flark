@@ -19,6 +19,6 @@ class ServerKillCommand implements CommandInterface
 
     public static function help(): string
     {
-        return 'Help';
+        return 'TODO';
     }
 }
